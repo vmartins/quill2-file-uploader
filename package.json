@@ -1,0 +1,26 @@
+{
+    "name": "quill2-file-uploader",
+    "version": "1.0.0",
+    "repository": "https://github.com/vmartins/quill2-file-uploader.git",
+    "description": "A module for Quill rich text editor to allow files to be uploaded to a server",
+    "main": "./dist/quill2-file-uploader.js",
+    "type": "module",
+    "scripts": {
+        "build": "vite build"
+    },
+    "keywords": [
+        "quill2",
+        "quill",
+        "quilljs",
+        "file",
+        "upload"
+    ],
+    "author": "Vitor Martins",
+    "license": "MIT",
+    "dependencies": {
+        "quill": "^2.0.3"
+    },
+    "devDependencies": {
+        "vite": "^7.1.3"
+    }
+}
